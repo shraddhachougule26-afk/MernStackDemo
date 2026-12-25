@@ -44,33 +44,34 @@
           </div>
         </div>
         <button type="button" class="btn-solid theme-primary" onclick="saveProduct()">Save</button>
-      </div>
-      <table class="table table-hover">
-        <thead>
-          <tr>
-            <th>pid</th>
-            <th>name</th>
-            <th>price</th>
-          </tr>
-        </thead>
-        <tbody id="tbody_id"></tbody>
-        <tfoot></tfoot>
-      </table>
-    </div>
+        </div>
+        <table class="table table-hover">
+          <thead>
+            <tr>
+              <th>pid</th>
+              <th>name</th>
+              <th>price</th>
+              </tr>
+              </thead>
 
-    <script>
-      function saveProduct(){
-            const id = document.getElementById("inputId").value
-            const name = document.getElementById("inputName").value
-            const price = document.getElementById("inputPrice").value
-            const tbody = document.getElementById('tbody_id')
-            const row = `<tr>
+              <tbody id="tbody_id"></tbody>
+              <tfoot></tfoot>
+              </table>
+              </div>
+
+              <script>
+                function saveProduct(){
+                  const id=document.getElementById("inputId").value
+                  const name=document.getElementByName("inputName").value
+                  const price=document.getElementById("inputPrice").value
+                  const tbody=document.getElementById('tbody_id')
+                  const row=`<tr>
                     <td>${id}</td>
                     <td>${name}</td>
                     <td>${price}</td>
-                </tr>`
-                tbody.innerHTML += row
-            }
-    </script>
-  </body>
-</html>
+                    </tr>`
+                    tdody.innerHTML+=row
+                }
+                </script>
+                </body>
+                </html>
